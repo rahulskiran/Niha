@@ -14,6 +14,12 @@
     "annc_PEJMEf": {
       "type": "annc",
       "blocks": {
+        "message_ga3mX9": {
+          "type": "message",
+          "settings": {
+            "text": "<p>Celebrate in NIHA — Holiday Offers Live Now</p>"
+          }
+        },
         "message_QDftnR": {
           "type": "message",
           "settings": {
@@ -28,6 +34,7 @@
         }
       },
       "block_order": [
+        "message_ga3mX9",
         "message_QDftnR",
         "message_tRrX8e"
       ],
