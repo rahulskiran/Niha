@@ -14,16 +14,16 @@
     "annc_PEJMEf": {
       "type": "annc",
       "blocks": {
+        "message_QDftnR": {
+          "type": "message",
+          "settings": {
+            "text": "<p>&nbsp;Holiday Luxe Edit — Up to 15% Off</p>"
+          }
+        },
         "message_ga3mX9": {
           "type": "message",
           "settings": {
             "text": "<p>Celebrate in NIHA — Holiday Offers Live Now</p>"
-          }
-        },
-        "message_QDftnR": {
-          "type": "message",
-          "settings": {
-            "text": "<p>&nbsp;Holiday Luxe Edit — Up to 30% Off</p>"
           }
         },
         "message_tRrX8e": {
@@ -34,8 +34,8 @@
         }
       },
       "block_order": [
-        "message_ga3mX9",
         "message_QDftnR",
+        "message_ga3mX9",
         "message_tRrX8e"
       ],
       "name": "Custom Announcement Bar",
